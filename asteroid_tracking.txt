@@ -329,7 +329,7 @@ MN0327			N11		190701		conv_c4d_190701_000554_ooi_r_v1_N11.fits
 MN0328			N11		190701		conv_c4d_190701_000554_ooi_r_v1_N11.fits
 MN0329			N11		190701		conv_c4d_190701_000554_ooi_r_v1_N11.fits
 MN0330			N11		190701		conv_c4d_190701_000554_ooi_r_v1_N11.fits
-MN0331			N11		190702 	conv_c4d_190702_021152_ooi_r_v1_N11.fits 
+MN0331			N11		190702 	        conv_c4d_190702_021152_ooi_r_v1_N11.fits 
 MN0332			N11		190702		conv_c4d_190702_021152_ooi_r_v1_N11.fits 
 MN0333			N11		190702		conv_c4d_190702_021152_ooi_r_v1_N11.fits 
 MN0334			N11		190702		conv_c4d_190702_021152_ooi_r_v1_N11.fits 
@@ -626,4 +626,7 @@ MN0624			N19		190817		conv_c4d_190817_000641_ooi_r_v1_N19.fits
 MN0625			N19		190817		conv_c4d_190817_000641_ooi_r_v1_N19.fits
 MN0626			N19		190817		conv_c4d_190817_000641_ooi_r_v1_N19.fits
 MN0627			N19		190817		conv_c4d_190817_020348_ooi_r_v1_N19.fits
-
+BG0001			N31		190701		conv_c4d_190701_000554_ooi_r_v1_N31.fits
+BG0002			N31		190701		conv_c4d_190701_000554_ooi_r_v1_N31.fits
+BG0003a			N31		190701		conv_c4d_190701_000554_ooi_r_v1_N31.fits
+BG0004			N31		190701		conv_c4d_190701_000554_ooi_r_v1_N31.fits
